@@ -28,8 +28,8 @@ window.GAMES = [
   },
   {
     id: 'foxsurvive', path: 'fox-survive-pub/',
-    name: ['仙狐倖存者', '仙狐幸存者', 'Fox Survive', '仙狐倖存者'],
-    sub: 'Fox Survive',
+    name: ['仙狐倖存者', '仙狐幸存者', 'Fox Survivors', '仙狐サバイバー'],
+    sub: 'Fox Survivors',
     tags: [['割草生存', '動作', '雙人共玩'], ['割草生存', '动作', '双人共玩'], ['Survivors-like', 'Action', '2-player co-op'], ['サバイバー系', 'アクション', '2人協力']],
     desc: [
       '只要移動，攻擊全自動。在鋪天蓋地的異獸群裡撿靈珠、升級選技能，撐過十五分鐘並打倒三個首領。可以找朋友兩個人一起玩。',
@@ -73,7 +73,6 @@ window.GAMES = [
       ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', '1× to 3× speed, made for playing on the side'],
       ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '1〜3 倍速、ながらプレイ向き'],
     ],
-    note: ['', '', 'This game is currently available in Traditional Chinese only.', 'このゲームは現在、繁体字中国語のみ対応です。'],
   },
   {
     id: 'foxrush', path: 'fox-rush-pub/',
