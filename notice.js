@@ -15,6 +15,7 @@
   function lang() {
     var l = '';
     try { l = (ds.langKey && localStorage.getItem(ds.langKey)) || ''; } catch (e) { /* 無痕模式 */ }
+    if (!l && ds.htmlLang !== undefined) l = document.documentElement.lang || '';     // data-html-lang：遊戲把語言寫在 <html lang>
     l = String(l || (navigator.languages && navigator.languages[0]) || navigator.language || 'zh-TW').toLowerCase();
     if (l.indexOf('zh') === 0) return /cn|sg|my|hans/.test(l) ? 'zh-CN' : 'zh-TW';
     return l.indexOf('ja') === 0 ? 'ja' : l.indexOf('en') === 0 ? 'en' : 'zh-TW';
