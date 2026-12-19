@@ -73,6 +73,7 @@ window.GAMES = [
       ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', '1× to 3× speed, made for playing on the side'],
       ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '1〜3 倍速、ながらプレイ向き'],
     ],
+    note: ['', '', 'This game is currently available in Traditional Chinese only.', 'このゲームは現在、繁体字中国語のみ対応です。'],
   },
   {
     id: 'foxrush', path: 'fox-rush-pub/',
