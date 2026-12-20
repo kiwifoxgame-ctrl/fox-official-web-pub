@@ -44,10 +44,10 @@ window.GAMES = [
       ['画面をドラッグして移動（PC は WASD／矢印キー）', '霊珠を集めてレベルアップ、三枚のカードから一つ選ぶ', '5・10・15 分にボスが出現、最後の一体を倒せばクリア'],
     ],
     feats: [
-      ['12 個關卡，各有寒冰、天雷、流沙等地形機制', '12 位狐仙、16 種主動技能', '雙人共玩：同機、區網或線上房號', '通關後開放無盡荒淵'],
-      ['12 个关卡，各有寒冰、天雷、流沙等地形机制', '12 位狐仙、16 种主动技能', '双人共玩：同机、局域网或线上房号', '通关后开放无尽荒渊'],
-      ['12 stages with terrain hazards such as ice, lightning and quicksand', '12 fox heroes and 16 active skills', 'Two-player co-op: same device, LAN, or online room code', 'Endless Abyss unlocks after the final stage'],
-      ['全 12 ステージ、氷・雷・流砂などの地形ギミック', '12 人の狐仙、16 種のアクティブスキル', '2 人協力：同じ端末・LAN・オンラインルーム', 'クリア後は無限モード「無尽荒淵」が解放'],
+      ['12 個關卡，各有寒冰、天雷、流沙等地形機制', '12 位狐仙、18 種主動技能', '雙人共玩：同機、區網或線上房號', '通關後開放無盡荒淵'],
+      ['12 个关卡，各有寒冰、天雷、流沙等地形机制', '12 位狐仙、18 种主动技能', '双人共玩：同机、局域网或线上房号', '通关后开放无尽荒渊'],
+      ['12 stages with terrain hazards such as ice, lightning and quicksand', '12 fox heroes and 18 active skills', 'Two-player co-op: same device, LAN, or online room code', 'Endless Abyss unlocks after the final stage'],
+      ['全 12 ステージ、氷・雷・流砂などの地形ギミック', '12 人の狐仙、18 種のアクティブスキル', '2 人協力：同じ端末・LAN・オンラインルーム', 'クリア後は無限モード「無尽荒淵」が解放'],
     ],
   },
   {
@@ -68,10 +68,10 @@ window.GAMES = [
       ['異獣を倒して得た霊気で、下のパネルから攻撃・防御・収入の強化を購入', '5 ウェーブごとに精鋭、10 ウェーブごとに界主。倒すと三択で尾術が覚醒', '碑の体力が尽きたら終了。獲得した霊玉で永久強化'],
     ],
     feats: [
-      ['九種尾術：天雷、霜華、環火等，每種最多三階', '6 個境界，撐到第 30 波解鎖下一個', '一到三倍速，適合掛著玩'],
-      ['九种尾术：天雷、霜华、环火等，每种最多三阶', '6 个境界，撑到第 30 波解锁下一个', '一到三倍速，适合挂着玩'],
-      ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', '1× to 3× speed, made for playing on the side'],
-      ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '1〜3 倍速、ながらプレイ向き'],
+      ['九種尾術：天雷、霜華、環火等，每種最多三階', '6 個境界，撐到第 30 波解鎖下一個', '一到三倍速，離線時也會積靈玉（最多 12 小時）'],
+      ['九种尾术：天雷、霜华、环火等，每种最多三阶', '6 个境界，撑到第 30 波解锁下一个', '一到三倍速，离线时也会积灵玉（最多 12 小时）'],
+      ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', '1× to 3× speed; the stele keeps collecting jade while you are away (up to 12 hours)'],
+      ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '1〜3 倍速、オフライン中も霊玉が貯まる（最大 12 時間）'],
     ],
   },
   {
@@ -92,10 +92,10 @@ window.GAMES = [
       ['スマホはドラッグ、PC は ← →／A D で左右移動', '青は増加、赤は減少、金は武器、紫は人数が足りれば報酬', '岩と異獣を避け、ボス戦では赤く光る落雷ゾーンから離れる'],
     ],
     feats: [
-      ['關卡無限，六種場景輪替', '四位狐仙：赤璃、霜華、羽弦、星闌，各有專長', '手機與電腦都能玩'],
-      ['关卡无限，六种场景轮替', '四位狐仙：赤璃、霜华、羽弦、星阑，各有专长', '手机与电脑都能玩'],
-      ['Endless stages across six rotating scenes', 'Four fox heroes, each with a specialty', 'Plays on phone and PC'],
-      ['ステージは無限、六つの景色が入れ替わり', '四人の狐仙、それぞれに得意分野', 'スマホでも PC でも遊べます'],
+      ['關卡無限，十二種場景輪替、各有天氣', '八位狐仙，各有專長與專屬武器', '手機與電腦都能玩'],
+      ['关卡无限，十二种场景轮替、各有天气', '八位狐仙，各有专长与专属武器', '手机与电脑都能玩'],
+      ['Endless stages across twelve rotating lands, each with its own weather', 'Eight fox heroes, each with a specialty and signature weapon', 'Plays on phone and PC'],
+      ['ステージは無限、天気付きの十二の景色が入れ替わり', '八人の狐仙、それぞれに得意分野と専用武器', 'スマホでも PC でも遊べます'],
     ],
   },
   {
@@ -121,6 +121,6 @@ window.GAMES = [
       ['Three ways to play: shared screen, solo with AI, or online with a room code or invite link', 'Governance, diplomacy, warfare, family and heroes', 'New players should start with the tutorial'],
       ['三つの遊び方：同じ画面で二人、AI と一人、オンラインで二人（ルーム番号・招待リンク）', '内政・外交・戦争・家族・群英', '初めての方はチュートリアルからどうぞ'],
     ],
-    note: ['', '', 'This game is currently available in Traditional Chinese only.', 'このゲームは現在、繁体字中国語のみ対応です。'],
+    note: ['', '', 'This game is currently available in Traditional and Simplified Chinese only.', 'このゲームは現在、繁体字・簡体字中国語のみ対応です。'],
   },
 ];
