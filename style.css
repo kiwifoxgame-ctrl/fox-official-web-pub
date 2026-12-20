@@ -66,3 +66,27 @@ a{color:inherit}
   .brand span{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.quick img{transition:none}}
+
+/* 聖誕主題（12/20～12/26 自動開，?xmas=1 強制開、?xmas=0 關） */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.xmas-banner{display:inline-block;margin:0 0 16px;padding:6px 22px;font-weight:800;font-size:clamp(14px,2.4vw,18px);color:#fff4d2;
+  background:linear-gradient(180deg,#c8283a,#8f1426);border:2px solid var(--gold);border-radius:999px;box-shadow:0 4px 14px rgba(60,0,10,.5),inset 0 0 0 2px rgba(255,210,122,.25);letter-spacing:.04em}
+.xmas-banner[hidden]{display:none}
+body.xmas{--gold:#ffd86b;--line:#7a3a5e}
+body.xmas .hero{background:
+  radial-gradient(60% 40% at 15% 0%,rgba(255,210,122,.25),transparent 70%),
+  radial-gradient(60% 40% at 85% 0%,rgba(255,210,122,.2),transparent 70%),
+  radial-gradient(90% 120% at 50% 115%,rgba(255,235,210,.55),transparent 60%),
+  linear-gradient(180deg,#14214a 0%,#4a2a6a 48%,#a8405e 82%,#e6a58a 100%);
+  border-bottom:4px solid var(--gold);position:relative}
+body.xmas .hero::before,body.xmas .hero::after{content:"🏮";position:absolute;top:-6px;font-size:44px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4));animation:sway 4s ease-in-out infinite;transform-origin:50% 0}
+body.xmas .hero::before{left:5%}
+body.xmas .hero::after{right:5%;animation-delay:-2s}
+body.xmas .top{border-bottom:2px solid var(--gold)}
+body.xmas .sec{border-left-color:#d8344a}
+body.xmas .game{border-color:#8a3a58}
+body.xmas .event{margin-top:10px;padding:8px 12px;font-size:14px;color:#fff4d2;background:linear-gradient(90deg,rgba(200,40,58,.55),rgba(143,20,38,.35));border:1px solid var(--gold);border-radius:12px}
+body.xmas .event b{color:var(--gold)}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@media (max-width:640px){body.xmas .hero::before,body.xmas .hero::after{font-size:30px}}
+@media (prefers-reduced-motion:reduce){body.xmas .hero::before,body.xmas .hero::after{animation:none}}

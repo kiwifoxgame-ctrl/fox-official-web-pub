@@ -33,6 +33,8 @@
     play: ['開始遊戲', '开始游戏', 'Play', 'プレイ'],
     howTo: ['怎麼玩', '怎么玩', 'How to play', '遊び方'],
     feat: ['特色', '特色', 'Features', '特徴'],
+    xmasBanner: ['🎄 聖誕雪夜 · 狐仙們祝你佳節愉快', '🎄 圣诞雪夜 · 狐仙们祝你佳节愉快', '🎄 Christmas Snow Night — happy holidays from the fox spirits', '🎄 クリスマス雪夜 · 狐仙たちからメリークリスマス'],
+    xmasEvent: ['🎁 聖誕活動', '🎁 圣诞活动', '🎁 Christmas event', '🎁 クリスマスイベント'],
     foot: ['感謝遊玩', '感谢游玩', 'Thanks for playing', '遊んでくれてありがとう'],
   };
 
@@ -44,6 +46,36 @@
     if (n.indexOf('zh') === 0) return /cn|sg|hans/.test(n) ? 'zh-Hans' : 'zh-Hant';
     if (n.indexOf('ja') === 0) return 'ja';
     return 'en';
+  }
+  function xmasOn() {
+    var q = new URLSearchParams(location.search).get('xmas');
+    if (q === '1') return true;
+    if (q === '0') return false;
+    var d = new Date();
+    return d.getMonth() === 11 && d.getDate() >= 20 && d.getDate() <= 26;
+  }
+  var XMAS = xmasOn();
+  function snow() {
+    if (!XMAS || document.getElementById('snow')) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    var c = document.createElement('canvas');
+    c.id = 'snow'; c.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(c);
+    var x = c.getContext('2d'), W, H, f = [];
+    function size() { W = c.width = innerWidth; H = c.height = innerHeight; }
+    size(); addEventListener('resize', size);
+    var n = Math.min(90, Math.round(innerWidth / 14));
+    for (var k = 0; k < n; k++) f.push({ x: Math.random() * W, y: Math.random() * H, r: 1 + Math.random() * 2.6, v: .4 + Math.random() * 1, p: Math.random() * 6.28 });
+    (function tick() {
+      x.clearRect(0, 0, W, H);
+      x.fillStyle = 'rgba(255,255,255,.85)';
+      f.forEach(function (s) {
+        s.y += s.v; s.p += .015; s.x += Math.sin(s.p) * .5;
+        if (s.y > H + 5) { s.y = -5; s.x = Math.random() * W; }
+        x.beginPath(); x.arc(s.x, s.y, s.r, 0, 6.283); x.fill();
+      });
+      requestAnimationFrame(tick);
+    })();
   }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -76,6 +108,9 @@
       langs.appendChild(b);
     });
 
+    document.body.classList.toggle('xmas', XMAS);
+    var ban = document.getElementById('xmasBanner');
+    if (ban) { ban.hidden = !XMAS; ban.textContent = T.xmasBanner[i]; }
     var quick = document.getElementById('quick');
     var games = document.getElementById('games');
     quick.textContent = '';
@@ -117,6 +152,12 @@
       body.appendChild(list(g.how[i]));
       body.appendChild(el('h4', null, T.feat[i]));
       body.appendChild(list(g.feats[i]));
+      if (XMAS && g.event) {
+        var ev = el('div', 'event');
+        ev.appendChild(el('b', null, T.xmasEvent[i] + '　'));
+        ev.appendChild(document.createTextNode(g.event[i]));
+        body.appendChild(ev);
+      }
       if (g.note && g.note[i]) body.appendChild(el('div', 'note', g.note[i]));
       card.appendChild(body);
       games.appendChild(card);
@@ -124,4 +165,5 @@
   }
 
   render(pick());
+  snow();
 })();

@@ -73,6 +73,7 @@ window.GAMES = [
       ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', '1× to 3× speed; the stele keeps collecting jade while you are away (up to 12 hours)'],
       ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '1〜3 倍速、オフライン中も霊玉が貯まる（最大 12 時間）'],
     ],
+    event: ['聖誕雪夜活動（12/20～12/26）：雪夜標題與庭院、每日雪夜賀禮、局內禮盒妖，打開得靈氣與額外靈玉', '圣诞雪夜活动（12/20～12/26）：雪夜标题与庭院、每日雪夜贺礼、局内礼盒妖，打开得灵气与额外灵玉', 'Christmas Snow Night event (Dec 20–26): snowy title and courtyard, a daily gift of free jade, and gift-box beasts that give spirit energy and bonus jade', 'クリスマス雪夜イベント（12/20〜12/26）：雪夜のタイトルと庭、毎日の雪夜ギフト、霊気と追加の霊玉をくれるギフトボックス妖'],
   },
   {
     id: 'foxrush', path: 'fox-rush-pub/',
