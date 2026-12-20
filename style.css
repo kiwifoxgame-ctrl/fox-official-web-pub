@@ -15,6 +15,8 @@ a{color:inherit}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding-top:6px;padding-bottom:6px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:.02em;white-space:nowrap}
 .brand img{border-radius:9px}
+.brand picture{flex:none;display:block}
+.brand img.logo{border-radius:0;width:auto;max-width:none;height:36px;filter:drop-shadow(0 0 1px rgba(255,255,255,.55))}
 .langs{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
 .langs button{font:inherit;font-size:13px;color:var(--dim);background:transparent;border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
 .langs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2a1740;font-weight:700}
@@ -63,7 +65,12 @@ a{color:inherit}
   .game .ico{width:104px;height:104px;border-radius:24px;flex:none}
   .game h3{font-size:22px}
   .game .en{display:block;margin:0}
-  .brand span{font-size:16px}
+  .brand{gap:6px}
+  .brand span{font-size:15px}
+  .brand img.logo{height:28px}
+  .top-in{gap:8px}
+  .langs{gap:4px}
+  .langs button{padding:4px 9px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.quick img{transition:none}}
 

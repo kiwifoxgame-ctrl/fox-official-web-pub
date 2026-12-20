@@ -2,7 +2,7 @@
   var LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja'];
   var LABEL = ['繁體中文', '简体中文', 'English', '日本語'];
   var T = {
-    title: ['KiwiFox Games 官方網站', 'KiwiFox Games 官方网站', 'KiwiFox Games — Official Site', 'KiwiFox Games 公式サイト'],
+    title: ['KiwiFox Culture 官方網站', 'KiwiFox Culture 官方网站', 'KiwiFox Culture — Official Site', 'KiwiFox Culture 公式サイト'],
     heroTitle: ['狐仙們的遊戲，都在這裡', '狐仙们的游戏，都在这里', 'All our games, in one place', '狐仙たちのゲーム、ぜんぶここに'],
     heroSub: [
       '免下載、免安裝，開瀏覽器就能玩。點圖示看說明，或直接開始。',
