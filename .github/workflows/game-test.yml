@@ -1,0 +1,40 @@
+name: 自動遊戲測試
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'   # 每 6 小時（UTC 0/6/12/18 點 = 台灣 8/14/20/2 點）
+  workflow_dispatch: {}      # 可在 Actions 頁面手動執行
+
+concurrency:
+  group: game-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 安裝 Playwright 和 Chromium
+        run: |
+          npm init -y >/dev/null
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+
+      - name: 跑測試並送出反饋
+        env:
+          FOX_FEEDBACK_KEY: ${{ secrets.FOX_FEEDBACK_KEY }}
+        run: node tests/game-test.mjs
+
+      - name: 上傳截圖和報告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: game-test-${{ github.run_number }}
+          path: test-output/
+          retention-days: 14
