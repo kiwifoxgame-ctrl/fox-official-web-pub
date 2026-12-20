@@ -25,6 +25,7 @@ window.GAMES = [
       ['20 chapters, 100 stages, twin-path maps and boss fights', '7 fox tribes and 60 kinds of beasts', 'Arena, Demon-Sealing Tower and world boss', 'Cloud saves — carry on from another device'],
       ['全 20 章 100 ステージ、二ルートのマップとボス戦', '7 族の霊狐、60 種の異獣', '仙狐闘技場・鎮妖塔・ワールドボス', 'クラウドセーブ対応、別の端末でも続きから'],
     ],
+    event: ['「雪夜狐燈」（12/20～12/26）：聖誕樹、金鈴與紅帽靈狐，戰場飄雪，每天第一次進大廳領聖誕禮盒', '「雪夜狐灯」（12/20～12/26）：圣诞树、金铃与红帽灵狐，战场飘雪，每天第一次进大厅领圣诞礼盒', '“Snow Night Fox Lanterns” (Dec 20–26): a Christmas tree, golden bells and foxes in red hats, snow on the battlefield, and a daily gift box in the lobby', '「雪夜の狐灯」（12/20〜12/26）：ツリーと金の鈴、赤い帽子の霊狐、雪の舞う戦場。ロビーで毎日ギフトボックスがもらえます'],
   },
   {
     id: 'foxsurvive', path: 'fox-survive-pub/',
@@ -49,6 +50,7 @@ window.GAMES = [
       ['12 stages with terrain hazards such as ice, lightning and quicksand', '12 fox heroes and 18 active skills', 'Two-player co-op: same device, LAN, or online room code', 'Endless Abyss unlocks after the final stage'],
       ['全 12 ステージ、氷・雷・流砂などの地形ギミック', '12 人の狐仙、18 種のアクティブスキル', '2 人協力：同じ端末・LAN・オンラインルーム', 'クリア後は無限モード「無尽荒淵」が解放'],
     ],
+    event: ['聖誕雪祭（12/20～12/26）：紅燈籠與聖誕樹、狐仙戴聖誕帽、戰場下雪、靈罐變成禮物，另有一次免費聖誕賀禮 300 靈玉', '圣诞雪祭（12/20～12/26）：红灯笼与圣诞树、狐仙戴圣诞帽、战场下雪、灵罐变成礼物，另有一次免费圣诞贺礼 300 灵玉', 'Christmas Snow Festival (Dec 20–26): red lanterns and Christmas trees, Santa hats on the foxes, snowy stages, urns turned into presents, and a one-time free gift of 300 jade', 'クリスマス雪祭り（12/20〜12/26）：赤い提灯とツリー、サンタ帽の狐仙、雪の降るステージ、壺はプレゼントに。霊玉 300 の無料ギフトも一回もらえます'],
   },
   {
     id: 'foxtower', path: 'fox-tower-pub/',
@@ -68,12 +70,12 @@ window.GAMES = [
       ['異獣を倒して得た霊気で、下のパネルから攻撃・防御・収入の強化を購入', '5 ウェーブごとに精鋭、10 ウェーブごとに界主。倒すと三択で尾術が覚醒', '碑の体力が尽きたら終了。獲得した霊玉で永久強化'],
     ],
     feats: [
-      ['九種尾術：天雷、霜華、環火等，每種最多三階', '6 個境界，撐到第 30 波解鎖下一個', '一到三倍速，離線時也會積靈玉（最多 12 小時）'],
-      ['九种尾术：天雷、霜华、环火等，每种最多三阶', '6 个境界，撑到第 30 波解锁下一个', '一到三倍速，离线时也会积灵玉（最多 12 小时）'],
-      ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', '1× to 3× speed; the stele keeps collecting jade while you are away (up to 12 hours)'],
-      ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '1〜3 倍速、オフライン中も霊玉が貯まる（最大 12 時間）'],
+      ['九種尾術：天雷、霜華、環火等，每種最多三階', '6 個境界，撐到第 30 波解鎖下一個', '最高十倍速，離線時也會積靈玉（最多 12 小時）'],
+      ['九种尾术：天雷、霜华、环火等，每种最多三阶', '6 个境界，撑到第 30 波解锁下一个', '最高十倍速，离线时也会积灵玉（最多 12 小时）'],
+      ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', 'Up to 10× speed; the stele keeps collecting jade while you are away (up to 12 hours)'],
+      ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '最大 10 倍速、オフライン中も霊玉が貯まる（最大 12 時間）'],
     ],
-    event: ['聖誕雪夜活動（12/20～12/26）：雪夜標題與庭院、每日雪夜賀禮、局內禮盒妖，打開得靈氣與額外靈玉', '圣诞雪夜活动（12/20～12/26）：雪夜标题与庭院、每日雪夜贺礼、局内礼盒妖，打开得灵气与额外灵玉', 'Christmas Snow Night event (Dec 20–26): snowy title and courtyard, a daily gift of free jade, and gift-box beasts that give spirit energy and bonus jade', 'クリスマス雪夜イベント（12/20〜12/26）：雪夜のタイトルと庭、毎日の雪夜ギフト、霊気と追加の霊玉をくれるギフトボックス妖'],
+    event: ['聖誕雪夜活動（12/20～12/26）：雪夜標題、庭院與專屬配樂、每日雪夜賀禮、局內禮盒妖，打開得靈氣與額外靈玉', '圣诞雪夜活动（12/20～12/26）：雪夜标题、庭院与专属配乐、每日雪夜贺礼、局内礼盒妖，打开得灵气与额外灵玉', 'Christmas Snow Night event (Dec 20–26): snowy title and courtyard with its own music, a daily gift of free jade, and gift-box beasts that give spirit energy and bonus jade', 'クリスマス雪夜イベント（12/20〜12/26）：雪夜のタイトルと庭に専用BGM、毎日の雪夜ギフト、霊気と追加の霊玉をくれるギフトボックス妖'],
   },
   {
     id: 'foxrush', path: 'fox-rush-pub/',
@@ -98,6 +100,7 @@ window.GAMES = [
       ['Endless stages across twelve rotating lands, each with its own weather', 'Eight fox heroes, each with a specialty and signature weapon', 'Plays on phone and PC'],
       ['ステージは無限、天気付きの十二の景色が入れ替わり', '八人の狐仙、それぞれに得意分野と専用武器', 'スマホでも PC でも遊べます'],
     ],
+    event: ['雪夜聖誕祭（12/20～12/26）：路上飄雪、紅燈籠與覆雪松樹、狐仙戴聖誕帽、寶甕變禮物盒，每天可免費領 200 靈玉', '雪夜圣诞祭（12/20～12/26）：路上飘雪、红灯笼与覆雪松树、狐仙戴圣诞帽、宝瓮变礼物盒，每天可免费领 200 灵玉', 'Snowy Yule Fest (Dec 20–26): snow on the road, red lanterns and snowy pines, Santa hats for your foxes, gift boxes instead of urns, and 200 free jade each day', '雪夜のクリスマス祭（12/20〜12/26）：道に雪が舞い、赤い提灯と雪の松、サンタ帽の狐仙、壺はプレゼント箱に。毎日霊玉 200 が無料でもらえます'],
   },
   {
     id: 'dualseal', path: 'dual-seal-pub/',
@@ -123,5 +126,6 @@ window.GAMES = [
       ['三つの遊び方：同じ画面で二人、AI と一人、オンラインで二人（ルーム番号・招待リンク）', '内政・外交・戦争・家族・群英', '初めての方はチュートリアルからどうぞ'],
     ],
     note: ['', '', 'This game is currently available in Traditional and Simplified Chinese only.', 'このゲームは現在、繁体字・簡体字中国語のみ対応です。'],
+    event: ['「雪夜賀歲」（12/20～12/26，免費）：雪景選單與紅燈籠、地圖城池積雪，新開局的第二季有白狐仙送來賀禮', '「雪夜贺岁」（12/20～12/26，免费）：雪景菜单与红灯笼、地图城池积雪，新开局的第二季有白狐仙送来贺礼', 'Dec 20–26, free: a snowy menu with red lanterns, snow-covered cities on the map, and a white fox spirit bringing a gift in the second season of a new game', '12/20〜12/26、無料：雪景色のメニューと赤い提灯、雪の積もる城、新しいゲームの二季目に白い狐仙が贈り物を届けます'],
   },
 ];
