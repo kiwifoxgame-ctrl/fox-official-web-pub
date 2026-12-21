@@ -25,7 +25,7 @@ window.GAMES = [
       ['20 chapters, 100 stages, twin-path maps and boss fights', '7 fox tribes and 60 kinds of beasts', 'Arena, Demon-Sealing Tower and world boss', 'Cloud saves — carry on from another device'],
       ['全 20 章 100 ステージ、二ルートのマップとボス戦', '7 族の霊狐、60 種の異獣', '仙狐闘技場・鎮妖塔・ワールドボス', 'クラウドセーブ対応、別の端末でも続きから'],
     ],
-    event: ['「雪夜狐燈」（12/20～12/26）：聖誕樹、金鈴與紅帽靈狐，戰場飄雪，點大廳聖誕樹看七天禮盒，每天第一次進大廳領聖誕禮盒，戰鬥中點紅燈籠還能得靈玉', '「雪夜狐灯」（12/20～12/26）：圣诞树、金铃与红帽灵狐，战场飘雪，点大厅圣诞树看七天礼盒，每天第一次进大厅领圣诞礼盒，战斗中点红灯笼还能得灵玉', '“Snow Night Fox Lanterns” (Dec 20–26): a Christmas tree, golden bells and foxes in red hats, snow on the battlefield, a seven-day gift calendar on the lobby tree, a daily gift box, and bonus jade for tapping red lanterns in battle', '「雪夜の狐灯」（12/20〜12/26）：ツリーと金の鈴、赤い帽子の霊狐、雪の舞う戦場。ロビーのツリーで七日間のギフトを確認でき、毎日ギフトボックスがもらえ、戦闘中に赤い提灯をタップすると霊玉も手に入ります'],
+    event: ['「雪夜狐燈」（12/20～12/26）：聖誕樹、金鈴與紅帽靈狐，戰場飄雪積雪，點大廳聖誕樹看七天禮盒，每天第一次進大廳領聖誕禮盒，戰鬥中點紅燈籠還能得靈玉', '「雪夜狐灯」（12/20～12/26）：圣诞树、金铃与红帽灵狐，战场飘雪积雪，点大厅圣诞树看七天礼盒，每天第一次进大厅领圣诞礼盒，战斗中点红灯笼还能得灵玉', '“Snow Night Fox Lanterns” (Dec 20–26): a Christmas tree, golden bells and foxes in red hats, falling and settled snow on the battlefield, a seven-day gift calendar on the lobby tree, a daily gift box, and bonus jade for tapping red lanterns in battle', '「雪夜の狐灯」（12/20〜12/26）：ツリーと金の鈴、赤い帽子の霊狐、雪が舞い積もる戦場。ロビーのツリーで七日間のギフトを確認でき、毎日ギフトボックスがもらえ、戦闘中に赤い提灯をタップすると霊玉も手に入ります'],
   },
   {
     id: 'foxsurvive', path: 'fox-survive-pub/',
@@ -50,7 +50,7 @@ window.GAMES = [
       ['12 stages with terrain hazards such as ice, lightning and quicksand', '12 fox heroes and 18 active skills', 'Two-player co-op: same device, LAN, or online room code', 'Endless Abyss unlocks after the final stage'],
       ['全 12 ステージ、氷・雷・流砂などの地形ギミック', '12 人の狐仙、18 種のアクティブスキル', '2 人協力：同じ端末・LAN・オンラインルーム', 'クリア後は無限モード「無尽荒淵」が解放'],
     ],
-    event: ['聖誕雪祭（12/20～12/26）：紅燈籠與聖誕樹、狐仙與首領戴聖誕帽、戰場下雪、靈罐變成禮物，另有一次免費聖誕賀禮 300 靈玉', '圣诞雪祭（12/20～12/26）：红灯笼与圣诞树、狐仙与首领戴圣诞帽、战场下雪、灵罐变成礼物，另有一次免费圣诞贺礼 300 灵玉', 'Christmas Snow Festival (Dec 20–26): red lanterns and Christmas trees, Santa hats on the foxes and bosses, snowy stages, urns turned into presents, and a one-time free gift of 300 jade', 'クリスマス雪祭り（12/20〜12/26）：赤い提灯とツリー、狐仙もボスもサンタ帽、雪の降るステージ、壺はプレゼントに。霊玉 300 の無料ギフトも一回もらえます'],
+    event: ['聖誕雪祭（12/20～12/26）：紅燈籠與聖誕樹、狐仙與首領戴聖誕帽、戰場下雪、靈罐變成禮物、靈珠變成聖誕吊飾球，另有一次免費聖誕賀禮 300 靈玉', '圣诞雪祭（12/20～12/26）：红灯笼与圣诞树、狐仙与首领戴圣诞帽、战场下雪、灵罐变成礼物、灵珠变成圣诞吊饰球，另有一次免费圣诞贺礼 300 灵玉', 'Christmas Snow Festival (Dec 20–26): red lanterns and Christmas trees, Santa hats on the foxes and bosses, snowy stages, urns turned into presents, spirit orbs turned into baubles, and a one-time free gift of 300 jade', 'クリスマス雪祭り（12/20〜12/26）：赤い提灯とツリー、狐仙もボスもサンタ帽、雪の降るステージ、壺はプレゼントに、霊珠はオーナメントに。霊玉 300 の無料ギフトも一回もらえます'],
   },
   {
     id: 'foxtower', path: 'fox-tower-pub/',
@@ -70,12 +70,12 @@ window.GAMES = [
       ['異獣を倒して得た霊気で、下のパネルから攻撃・防御・収入の強化を購入', '5 ウェーブごとに精鋭、10 ウェーブごとに界主。倒すと三択で尾術が覚醒', '碑の体力が尽きたら終了。獲得した霊玉で永久強化'],
     ],
     feats: [
-      ['九種尾術：天雷、霜華、環火等，每種最多三階', '6 個境界，撐到第 30 波解鎖下一個', '最高十倍速，離線時也會積靈玉（最多 12 小時）', '每日任務與六條分階成就領靈玉'],
-      ['九种尾术：天雷、霜华、环火等，每种最多三阶', '6 个境界，撑到第 30 波解锁下一个', '最高十倍速，离线时也会积灵玉（最多 12 小时）', '每日任务与六条分阶成就领灵玉'],
-      ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', 'Up to 10× speed; the stele keeps collecting jade while you are away (up to 12 hours)', 'Daily quests and six tiered achievements pay out jade'],
-      ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '最大 10 倍速、オフライン中も霊玉が貯まる（最大 12 時間）', 'デイリー任務と六つの段階式実績で霊玉を獲得'],
+      ['九種尾術：天雷、霜華、環火等，每種最多三階', '6 個境界，撐到第 30 波解鎖下一個', '最高十倍速，離線時也會積靈玉（最多 12 小時）', '每日、每週任務與六條分階成就領靈玉'],
+      ['九种尾术：天雷、霜华、环火等，每种最多三阶', '6 个境界，撑到第 30 波解锁下一个', '最高十倍速，离线时也会积灵玉（最多 12 小时）', '每日、每周任务与六条分阶成就领灵玉'],
+      ['Nine tail arts — thunder, frost, ring of fire and more — each up to three tiers', '6 realms; reach wave 30 to unlock the next', 'Up to 10× speed; the stele keeps collecting jade while you are away (up to 12 hours)', 'Daily and weekly quests plus six tiered achievements pay out jade'],
+      ['九種の尾術（天雷・霜華・環火など）、それぞれ最大三段階', '6 つの境界、30 ウェーブ到達で次を解放', '最大 10 倍速、オフライン中も霊玉が貯まる（最大 12 時間）', 'デイリー・ウィークリー任務と六つの段階式実績で霊玉を獲得'],
     ],
-    event: ['聖誕雪夜活動（12/20～12/26）：雪夜標題與庭院、專屬配樂（含局內）、每日雪夜賀禮、局內禮盒妖，打開得靈氣與額外靈玉；限定成就「雪夜守燈人」', '圣诞雪夜活动（12/20～12/26）：雪夜标题与庭院、专属配乐（含局内）、每日雪夜贺礼、局内礼盒妖，打开得灵气与额外灵玉；限定成就「雪夜守灯人」', 'Christmas Snow Night event (Dec 20–26): snowy title and courtyard, its own music including in battle, a daily gift of free jade, and gift-box beasts that give spirit energy and bonus jade, plus a limited achievement, “Snow Night Lamp Keeper”', 'クリスマス雪夜イベント（12/20〜12/26）：雪夜のタイトルと庭、戦闘中も流れる専用BGM、毎日の雪夜ギフト、霊気と追加の霊玉をくれるギフトボックス妖、限定実績「雪夜の灯守」'],
+    event: ['聖誕雪夜活動（12/20～12/26）：雪夜標題與庭院、專屬配樂（含局內）、每日雪夜賀禮、局內禮盒妖，打開得靈氣與額外靈玉；精英與界主也戴紅帽；限定成就「雪夜守燈人」', '圣诞雪夜活动（12/20～12/26）：雪夜标题与庭院、专属配乐（含局内）、每日雪夜贺礼、局内礼盒妖，打开得灵气与额外灵玉；精英与界主也戴红帽；限定成就「雪夜守灯人」', 'Christmas Snow Night event (Dec 20–26): snowy title and courtyard, its own music including in battle, a daily gift of free jade, and gift-box beasts that give spirit energy and bonus jade, red hats on elites and realm lords, plus a limited achievement, “Snow Night Lamp Keeper”', 'クリスマス雪夜イベント（12/20〜12/26）：雪夜のタイトルと庭、戦闘中も流れる専用BGM、毎日の雪夜ギフト、霊気と追加の霊玉をくれるギフトボックス妖、精鋭と界主も赤い帽子。限定実績「雪夜の灯守」'],
   },
   {
     id: 'foxrush', path: 'fox-rush-pub/',
@@ -95,12 +95,12 @@ window.GAMES = [
       ['スマホはドラッグ、PC は ← →／A D で左右移動', '青は増加、赤は減少、金は武器、紫は人数が足りれば報酬', '岩と異獣を避け、ボス戦では赤く光る落雷ゾーンから離れる'],
     ],
     feats: [
-      ['關卡無限，十二種場景輪替、各有天氣', '八位狐仙，各有專長與專屬武器；武器升滿會覺醒', '手機與電腦都能玩'],
-      ['关卡无限，十二种场景轮替、各有天气', '八位狐仙，各有专长与专属武器；武器升满会觉醒', '手机与电脑都能玩'],
-      ['Endless stages across twelve rotating lands, each with its own weather', 'Eight fox heroes, each with a specialty and signature weapon; max-level weapons Awaken', 'Plays on phone and PC'],
-      ['ステージは無限、天気付きの十二の景色が入れ替わり', '八人の狐仙、それぞれに得意分野と専用武器。最大レベルで武器が覚醒', 'スマホでも PC でも遊べます'],
+      ['關卡無限，十二種場景輪替、各有天氣', '八位狐仙，各有專長與專屬武器；武器升滿會覺醒', '第 3 關起路上有靈泉，走進去分身立刻增加', '手機與電腦都能玩'],
+      ['关卡无限，十二种场景轮替、各有天气', '八位狐仙，各有专长与专属武器；武器升满会觉醒', '第 3 关起路上有灵泉，走进去分身立刻增加', '手机与电脑都能玩'],
+      ['Endless stages across twelve rotating lands, each with its own weather', 'Eight fox heroes, each with a specialty and signature weapon; max-level weapons Awaken', 'From stage 3, spirit springs on the road instantly add foxes to your squad', 'Plays on phone and PC'],
+      ['ステージは無限、天気付きの十二の景色が入れ替わり', '八人の狐仙、それぞれに得意分野と専用武器。最大レベルで武器が覚醒', 'ステージ 3 から道に霊泉が現れ、入ると分身がすぐ増えます', 'スマホでも PC でも遊べます'],
     ],
-    event: ['雪夜聖誕祭（12/20～12/26）：路上飄雪、紅燈籠與覆雪松樹、狐仙、異獸與首領戴聖誕紅帽、寶甕變禮物盒、節慶結算畫面、路上會飄的福燈（射破掉靈玉），每天可免費領 200 靈玉', '雪夜圣诞祭（12/20～12/26）：路上飘雪、红灯笼与覆雪松树、狐仙、异兽与首领戴圣诞红帽、宝瓮变礼物盒、节庆结算画面、路上会飘的福灯（射破掉灵玉），每天可免费领 200 灵玉', 'Snowy Yule Fest (Dec 20–26): snow on the road, red lanterns and snowy pines, Santa hats for your foxes, beasts and bosses, gift boxes instead of urns, a festive results screen, floating lucky lanterns to shoot for jade, and 200 free jade each day', '雪夜のクリスマス祭（12/20〜12/26）：道に雪が舞い、赤い提灯と雪の松、狐仙も異獣もボスもサンタ帽、壺はプレゼント箱に、結果画面もお祭り仕様、撃つと霊玉が出る福灯も。毎日霊玉 200 が無料でもらえます'],
+    event: ['雪夜聖誕祭（12/20～12/26）：路上飄雪、紅燈籠與覆雪松樹、掛冬青金鈴的積雪鳥居、狐仙、異獸與首領戴聖誕紅帽、寶甕變禮物盒、節慶結算畫面、路上會飄的福燈（射破掉靈玉），每天可免費領 200 靈玉', '雪夜圣诞祭（12/20～12/26）：路上飘雪、红灯笼与覆雪松树、挂冬青金铃的积雪鸟居、狐仙、异兽与首领戴圣诞红帽、宝瓮变礼物盒、节庆结算画面、路上会飘的福灯（射破掉灵玉），每天可免费领 200 灵玉', 'Snowy Yule Fest (Dec 20–26): snow on the road, red lanterns and snowy pines, snow-capped torii with holly and bells, Santa hats for your foxes, beasts and bosses, gift boxes instead of urns, a festive results screen, floating lucky lanterns to shoot for jade, and 200 free jade each day', '雪夜のクリスマス祭（12/20〜12/26）：道に雪が舞い、赤い提灯と雪の松、柊と鈴を飾った雪の鳥居、狐仙も異獣もボスもサンタ帽、壺はプレゼント箱に、結果画面もお祭り仕様、撃つと霊玉が出る福灯も。毎日霊玉 200 が無料でもらえます'],
   },
   {
     id: 'dualseal', path: 'dual-seal-pub/',
